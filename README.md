@@ -120,10 +120,6 @@ resource "aws_instance" "app" {
 }
 ```
 
-## License
-
-MIT
-
 ## Author
 
-Allianz Trade - Infrastructure Team
+Firas Fendri
